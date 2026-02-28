@@ -1,0 +1,38 @@
+<Solution>
+  <Configurations>
+    <Platform Name="Any CPU" />
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="Actividad 2.1 Algoritmos a Lenguajes/Actividad 2.1 Algoritmos a Lenguajes.vcxproj" Id="717620d7-6320-4f5b-8b12-fa951029f9aa" />
+  <Project Path="CuadradoCubo.cpp/CuadradoCubo.cpp.vcxproj" Id="e05b3f4e-dd54-494d-9399-2d31fbb6b4a3" />
+  <Project Path="CuadradoCubo.py/CuadradoCubo.py.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="bac16125-1015-42ae-8475-fc28715ef52f">
+    <Platform Project="AnyCPU" />
+    <Build Project="false" />
+  </Project>
+  <Project Path="Doble.cpp/Doble.cpp.vcxproj" Id="9d7309bc-89cf-4882-94e4-104707e85c16" />
+  <Project Path="Doble.py/Doble.py.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="6ea12c39-c981-4843-9ac8-49c894349e34">
+    <Platform Project="AnyCPU" />
+    <Build Project="false" />
+  </Project>
+  <Project Path="DosValores.cpp/DosValores.cpp.vcxproj" Id="7083ee50-842e-4869-9ca4-c0dbf86d1bc8" />
+  <Project Path="DosValores.py/DosValores.py.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="d5ef68cb-c38d-4c16-b8f5-09419953c0d9">
+    <Platform Project="AnyCPU" />
+    <Build Project="false" />
+  </Project>
+  <Project Path="Raiz.cpp/Raiz.cpp.vcxproj" Id="0fcc6203-0470-40f6-9cec-d916bc891302" />
+  <Project Path="Raiz.py/Raiz.py.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="9afc21f6-dcf8-4328-af85-2db4d7203a0a">
+    <Platform Project="AnyCPU" />
+    <Build Project="false" />
+  </Project>
+  <Project Path="SumaTriple.cpp/SumaTriple.cpp.vcxproj" Id="6e5e1b74-2408-4acf-8237-d8563a161fcd" />
+  <Project Path="SumaTriple.py/SumaTriple.py.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="f5937c90-47cb-4e12-8aed-f66fbfe210bb">
+    <Platform Project="AnyCPU" />
+    <Build Project="false" />
+  </Project>
+  <Project Path="TresNumeros.py/TresNumeros.py.pyproj" Type="888888a0-9f3d-457c-b088-3a5042f75d52" Id="78aa3ea5-d7c1-4843-8ae8-263c6a667314">
+    <Platform Project="AnyCPU" />
+    <Build Project="false" />
+  </Project>
+  <Project Path="TresNumeros/TresNumeros.vcxproj" Id="d95721a8-d893-45b4-824a-07fc12862628" />
+</Solution>
